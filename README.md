@@ -54,12 +54,6 @@
 - 🧪 Explored **clinical and demographic features** to assess readmission risk  
 - 📈 Random Forest achieved **AUC = 0.87**  
 
----
-
-### 📉 [Customer Churn Prediction & Retention Strategy](https://github.com/juveriya-zameer/customer-churn)  
-- 📊 **XGBoost** achieved **85% accuracy** with strong recall for churned customers  
-- 💡 Suggested actionable strategies for **customer retention**  
-
 
 ## 📖 Research Interests  
 - 🧠 Deep Learning & Reinforcement Learning  
