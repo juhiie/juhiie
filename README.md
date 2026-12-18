@@ -30,6 +30,16 @@
 
 ## 📌 Featured Projects  
 
+### 📊 [Telecom Campaign Analytics – SQL & Power BI](https://github.com/juhiie/telecom-campaign-analytics)
+
+- Developed an end-to-end business intelligence solution using SQL Server and Power BI.
+- Analyzed 70 residential buildings, 13,082 suites and $403,000 in simulated marketing expenditure.
+- Built an interactive eight-page Power BI dashboard covering subscriber acquisition, churn, campaign efficiency and competitor performance.
+- Applied correlation analysis to evaluate relationships between marketing spending, customer acquisition and churn.
+- Delivered data-driven insights and recommendations to support business decision-making.
+
+**Technologies:** SQL Server | Power BI | DAX | Statistical Analysis | Data Visualization
+
 ### ⚡ [EV Charging Stations Optimization – Montréal](https://drive.google.com/file/d/15Vt1-HUhMP7V-kau2lWWBhaQzuYVHbG1/view?usp=sharing)  
 - 📊 Analyzed EV charging stations across **Montréal**  
 - 🧮 Applied **K-Means & DBSCAN clustering** to optimize charging station distribution  
