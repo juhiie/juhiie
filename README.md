@@ -1,87 +1,67 @@
-# 👩‍💻 Hi, I’m Juveriya Zameer!  
+# Juveriya Zameer
 
-🎓 **Master’s in Applied Data Science (University of Ottawa)** | **Bachelor’s in Computer Science & Engineering** 
-📊 **Data Analyst | Machine Learning Enthusiast | Aspiring Researcher**  
-🌱 Exploring **Deep Learning, Reinforcement Learning, and Intrusion Detection Systems**  
+**Data Analytics · Business Intelligence · Applied Data Science**
 
----
+I turn business questions into clear analytical workflows, reliable dashboards and actionable insights. My background combines enterprise BI and data governance experience with graduate-level applied data science and machine learning projects.
 
-## 🚀 About Me  
-- 🔍 Passionate about **machine learning research** in **cybersecurity, healthcare, and telecom analytics**  
-- 💡 Skilled in **data analysis, feature engineering, visualization, and predictive modeling**  
-- 🌐 Experienced across **telecom, healthcare, and supply chain** domains  
-- 🎯 Preparing for **PhD research in AI/ML** with focus on **optimization & reinforcement learning**  
+Master of Digital Transformation & Innovation (Applied Data Science), University of Ottawa · Bachelor’s in Computer Science & Engineering
+
+**Career interests:** Data Analyst · BI Developer · Data Science internship / co-op
+
+[Connect on LinkedIn](https://www.linkedin.com/in/juveriya-zameer-11a7101a6/) · [Explore my repositories](https://github.com/juhiie?tab=repositories)
 
 ---
 
-## 🛠️ Tech Stack  
+## Featured analytics projects
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)  
-![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)  
-![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)  
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)  
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)  
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)  
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)  
-![Power BI](https://img.shields.io/badge/PowerBI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)  
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)  
+| [Telecom Campaign Analytics](https://github.com/juhiie/telecom-campaign-analytics) | [Superstore Retail Analytics](https://github.com/juhiie/Superstore-data-model-and-visualization-in-Tableau#readme) |
+| :--- | :--- |
+| [![Power BI executive summary](https://raw.githubusercontent.com/juhiie/telecom-campaign-analytics/main/powerbi/01-executive-summary.png)](https://github.com/juhiie/telecom-campaign-analytics#readme) | [![Tableau retail performance dashboard](https://raw.githubusercontent.com/juhiie/Superstore-data-model-and-visualization-in-Tableau/main/images/superstore-tableau-dashboard.webp)](https://github.com/juhiie/Superstore-data-model-and-visualization-in-Tableau#readme) |
+| End-to-end campaign performance analysis covering acquisition, spending efficiency and estimated churn. | Collaborative academic retail BI project comparing star and snowflake schemas, sales trends and profitability. |
+| **SQL Server · Power BI · DAX · Statistical analysis · QA** | **Tableau · Dimensional modeling · Retail KPIs · Data visualization** |
 
----
+### Telecom project highlights
 
-## 📌 Featured Projects  
+- Analyzed **70 synthetic building records**, 13,082 suites and $403,000 in simulated campaign expenditure.
+- Developed 24 SQL analysis queries, seven DAX measures and interactive Power BI reporting with drill-through.
+- Validated seven overall KPIs and 41 building ranking entries against SQL; documented business recommendations and limitations.
 
-### 📊 [Telecom Campaign Analytics – SQL & Power BI](https://github.com/juhiie/telecom-campaign-analytics)
+### Superstore project highlights
 
-- Developed an end-to-end business intelligence solution using SQL Server and Power BI.
-- Analyzed 70 residential buildings, 13,082 suites and $403,000 in simulated marketing expenditure.
-- Built an interactive eight-page Power BI dashboard covering subscriber acquisition, churn, campaign efficiency and competitor performance.
-- Applied correlation analysis to evaluate relationships between marketing spending, customer acquisition and churn.
-- Delivered data-driven insights and recommendations to support business decision-making.
+- Designed conceptual star and snowflake models for product, customer, order, geographic and sales data.
+- Used Tableau visualizations to explore sales and profit trends, customer measures and category performance.
+- Presented the original dashboard screenshot, documented findings and identified opportunities for metric validation.
 
-**Technologies:** SQL Server | Power BI | DAX | Statistical Analysis | Data Visualization
+## Enterprise experience and data quality
 
-### ⚡ [EV Charging Stations Optimization – Montréal](https://drive.google.com/file/d/15Vt1-HUhMP7V-kau2lWWBhaQzuYVHbG1/view?usp=sharing)  
-- 📊 Analyzed EV charging stations across **Montréal**  
-- 🧮 Applied **K-Means & DBSCAN clustering** to optimize charging station distribution  
-- 🗺️ Visualized geospatial clusters and **identified underserved areas**  
-- 🌱 Supports **sustainable mobility & smart city planning**
+| Project | What it demonstrates |
+| --- | --- |
+| [Enterprise BI & Data Governance](https://github.com/juhiie/enterprise-bi-data-governance) | Sanitized professional case studies: application portfolio reporting, knowledge management and cross-system data reconciliation. |
+| [CanBeWell Healthcare Application QA](https://github.com/juhiie/Quality-Assuarance-Canbewell-2.0) | Graduate research in functional test automation, content and link validation, defect tracking and regression verification using Cypress and JavaScript. |
 
----
+## Applied machine learning and research
 
-### 🛡️ [Graph-Based Intrusion Detection using ML](https://github.com/juhiie/Anomaly-detection-and-provenance-Analysis)  
-- 🚀 Improved detection of DDoS attacks with **93% accuracy**  
-- 📊 Leveraged graph metrics like **clustering coefficient** and **betweenness centrality**  
+| Project | What it demonstrates |
+| --- | --- |
+| [Intrusion Detection & Provenance Analysis](https://github.com/juhiie/Anomaly-detection-and-provenance-Analysis) | Network traffic classification with CIC-IDS2017; exploratory graph analysis using centrality and PageRank in NetworkX. |
+| [EV Charging Station Analysis — Montréal](https://drive.google.com/file/d/15Vt1-HUhMP7V-kau2lWWBhaQzuYVHbG1/view?usp=sharing) | Academic geospatial analysis using K-means and DBSCAN clustering. |
+| [NLP Chatbot](https://drive.google.com/file/d/1Rji9sfAZWI5BIrpVgj1YgGePlOnGhZIA/view?usp=sharing) | Academic intent classification and natural language processing project. |
+| [Diabetes Patient Readmission Classification](https://drive.google.com/file/d/1Fx6OEkVBsAK-AjZtWI36a6prdwTX9F40/view?usp=sharing) | Academic predictive modeling and model evaluation. |
 
----
+The Google Drive links are historical project reports; the GitHub projects above include their own documentation.
 
-### 🗨️ [NLP Chatbot](https://drive.google.com/file/d/1Rji9sfAZWI5BIrpVgj1YgGePlOnGhZIA/view?usp=sharing)  
-- 💬 Achieved **90%+ accuracy** in intent classification  
-- 🔄 Interactive chatbot deployment in Google Colab  
+## Technical toolkit
 
----
+| Focus | Tools and skills |
+| --- | --- |
+| **BI & reporting** | Power BI, Tableau, Domo, Excel, DAX |
+| **Data preparation & databases** | SQL, SQL Server, pandas, data cleaning, validation, dimensional modeling |
+| **Analytics & ML** | Python, R, NumPy, scikit-learn, NetworkX, exploratory analysis, classification, model evaluation |
+| **Business analysis & quality** | Requirements analysis, data governance, ServiceNow, SharePoint, Cypress, JavaScript |
+| **Integration** | APIs, XML, JSON, Postman |
 
-### 🩺 [Diabetes Patient Readmission Classification](https://drive.google.com/file/d/1Fx6OEkVBsAK-AjZtWI36a6prdwTX9F40/view?usp=sharing)  
-- 🧪 Explored **clinical and demographic features** to assess readmission risk  
-- 📈 Random Forest achieved **AUC = 0.87**  
+## Current focus
 
-
-## 📖 Research Interests  
-- 🧠 Deep Learning & Reinforcement Learning  
-- 🛡️ Intrusion Detection & Cybersecurity Analytics  
-- 🚑 AI in Healthcare (predictive models for treatment planning & optimization)  
-- 📡 Telecom Analytics (churn, network optimization)  
-
----
-
-
-
----
-
-## 🤝 Let’s Connect!  
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/juveriya-zameer-11a7101a6/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/juhiie)  
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jzame091@uottawa.ca)  
-
----
-
-✨ *“Data tells stories, I turn them into insights.”*  
+- Strengthening Power BI and SQL capabilities, including preparation for the Microsoft PL-300 exam.
+- Building portfolio projects that connect business intelligence with applied machine learning and data science.
+- Making analytical results reproducible, transparent and easy for stakeholders to use.
